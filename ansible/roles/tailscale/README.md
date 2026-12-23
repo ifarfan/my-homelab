@@ -2,6 +2,7 @@
 
 Run **tailscale** in a `container` as a **subnet route**
 
+See: https://www.roosmaa.net/blog/2024/unexpiring-tailscale-auth-keys/
 See https://tailscale.com/kb/1282/docker
 Examples: https://github.com/tailscale-dev/docker-guide-code-examples
 

@@ -6,8 +6,8 @@ is_cloudybox: false
 tailscale_directory: /opt/tailscale
 tailscale_routes: 192.168.136.0/24
 
-tailscale_homelab_authkey: "{{ lookup('ansible.builtin.ini', 'homelab_auth_key', section='tailscale', file='credentials.ini') }}"
-tailscale_cloudybox_authkey: "{{ lookup('ansible.builtin.ini', 'cloudybox_auth_key', section='tailscale', file='credentials.ini') }}"
+tailscale_homelab_authkey: "{{ lookup('ansible.builtin.ini', 'homelab_auth_client_secret', section='tailscale', file='credentials.ini') }}"
+tailscale_cloudybox_authkey: "{{ lookup('ansible.builtin.ini', 'cloudybox_auth_client_secret', section='tailscale', file='credentials.ini') }}"
 tailscale_authkey: "{{ tailscale_cloudybox_authkey if is_cloudybox == true else tailscale_homelab_authkey }}"
 
 # yamllint disable rule:line-length

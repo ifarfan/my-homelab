@@ -1,0 +1,16 @@
+---
+- name: Get dynamic nodes list
+  ansible.builtin.import_playbook: proxmox-get-nodes.yml
+
+- name: Uptime for Proxmox servers
+  hosts: my_proxmox_nodes
+  become: true
+  gather_facts: false
+  tasks:
+    - name: Run uptime
+      ansible.builtin.shell: uptime
+      register: uptime_result
+
+    - name: Show uptime output
+      ansible.builtin.debug:
+        var: uptime_result.stdout_lines
