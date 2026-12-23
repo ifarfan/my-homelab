@@ -1,25 +1,19 @@
 ---
 collections:
   - name: ansible.netcommon
-    type: git
     version: ">=7.2.0"
 
   - name: ansible.posix
-    type: git
     version: ">=1.6.2"
 
   - name: ansible.utils
-    type: git
     version: ">=5.1.2"
 
   - name: community.general
-    type: git
     version: ">=10.4.0"
 
   - name: community.docker
-    type: git
     version: ">=4.6.1"
 
   - name: community.proxmox
-    type: git
     version: ">=1.0.1"
