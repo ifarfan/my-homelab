@@ -1,19 +1,25 @@
 ---
 collections:
   - name: ansible.netcommon
+    src: https://galaxy.ansible.com
     version: ">=7.2.0"
 
   - name: ansible.posix
+    src: https://galaxy.ansible.com
     version: ">=1.6.2"
 
   - name: ansible.utils
+    src: https://galaxy.ansible.com
     version: ">=5.1.2"
 
   - name: community.general
+    src: https://galaxy.ansible.com
     version: ">=10.4.0"
 
   - name: community.docker
+    src: https://galaxy.ansible.com
     version: ">=4.6.1"
 
   - name: community.proxmox
+    src: https://galaxy.ansible.com
     version: ">=1.0.1"
