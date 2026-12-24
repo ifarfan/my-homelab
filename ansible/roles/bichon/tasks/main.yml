@@ -28,6 +28,7 @@
   loop:
     - data
     - envelope
+    - eml
 
 - name: Copy .ENV file
   ansible.builtin.template:
