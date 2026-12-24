@@ -13,7 +13,7 @@ tasks:
     cmds:
       - task: ansible-proxmox
         vars:
-          P_PLAYBOOK: 'proxmox-nodes-provision.yml'
+          P_PLAYBOOK: 'proxmox-get-nodes.yml'
           P_TAGS: '--list-hosts'
 
   provision-nodes:
@@ -43,3 +43,10 @@ tasks:
       - task: ansible-proxmox
         vars:
           P_PLAYBOOK: 'proxmox-pbs-provision.yml'
+
+  uptime-nodes:
+    desc: Show uptime for Proxmox nodes
+    cmds:
+      - task: ansible-proxmox
+        vars:
+          P_PLAYBOOK: 'proxmox-nodes-uptime.yml'

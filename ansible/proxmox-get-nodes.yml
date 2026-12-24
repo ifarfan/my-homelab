@@ -12,6 +12,11 @@
             groups: my_proxmox_nodes
           loop: "{{ groups.proxmox_nodes }}"
 
+        - name: Add PBS to nodes
+          ansible.builtin.add_host:
+            hostname: "mbk.{{ global_domain }}"
+            groups: my_proxmox_nodes
+
         - name: List FQDN Proxmox nodes
           ansible.builtin.debug:
             msg: "{{ groups.my_proxmox_nodes }}"

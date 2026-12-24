@@ -10,6 +10,8 @@
     - name: Reboot 1 proxmox node at the time + wait up to 3 mins
       throttle: 1
       ansible.builtin.reboot:
+        connect_timeout: 30
+        pre_reboot_delay: 5       # let ansible close ssh connection to clear boot_id
         post_reboot_delay: 60
-        reboot_timeout: 90
+        reboot_timeout: 120
         test_command: /usr/bin/systemctl status pvedaemon
